@@ -1,0 +1,45 @@
+[build-system]
+requires = ["hatchling>=1.21"]
+build-backend = "hatchling.build"
+
+[project]
+name = "mini-agent-core"
+version = "0.1.0"
+description = "A small, observable and testable AI agent runtime with zero runtime dependencies."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "zhoubiao188" }]
+requires-python = ">=3.10"
+dependencies = []
+keywords = ["ai-agent", "llm", "react", "observability", "evals"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Software Development :: Libraries",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[project.urls]
+Homepage = "https://github.com/zhoubiao188/mini-agent-core"
+Issues = "https://github.com/zhoubiao188/mini-agent-core/issues"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/miniagent"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
