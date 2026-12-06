@@ -6,7 +6,7 @@
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 
-30 行 ReAct 可以跑通 Demo，但它通常缺少四样东西：**停止条件、工具边界、可观测性、可回归的评测**。这个仓库用不到 1000 行 Python 把它们补齐，并且只用标准库，方便你复制、改造、嵌入现有服务。
+30 行 ReAct 可以跑通 Demo，但它通常缺少四样东西：**停止条件、工具边界、可观测性、可回归的评测**。这个仓库用约 1500 行 Python 把它们补齐，并且只用标准库，方便你复制、改造、嵌入现有服务。
 
 ```text
 agent.run(task)
